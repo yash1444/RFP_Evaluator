@@ -1,0 +1,26 @@
+{
+  "evaluation_summary": {
+    "total_bidders": 2,
+    "qualified_bidders": 2,
+    "pending_review": 0,
+    "not_qualified": 0,
+    "average_score": 87.65,
+    "minimum_passing_score": 70.0
+  },
+  "qualified_bidders": [
+    "Dummy  1",
+    "Sample-RFP 1"
+  ],
+  "pending_review": [],
+  "not_qualified": [],
+  "bidder_rankings": [
+    [
+      "Sample-RFP 1",
+      88.23529411764706
+    ],
+    [
+      "Dummy  1",
+      87.05882352941177
+    ]
+  ]
+}

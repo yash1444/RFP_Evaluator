@@ -1,0 +1,11 @@
+langchain
+langchain_ollama
+langchain_huggingface
+pdfplumber
+pandas
+numpy
+python-docx
+openpyxl
+tqdm
+typing-extensions
+dataclasses-json
