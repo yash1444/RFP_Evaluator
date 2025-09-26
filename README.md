@@ -260,9 +260,6 @@ The system supports multiple scoring approaches:
    - Enable manual review for low-confidence scores
    - Adjust scoring weights
 
-### Logs
-
-Check `rfp_scoring.log` for detailed system logs and error messages.
 
 ## Contributing
 
@@ -272,9 +269,6 @@ Check `rfp_scoring.log` for detailed system logs and error messages.
 4. Ensure all tests pass
 5. Submit a pull request
 
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## Acknowledgments
 
